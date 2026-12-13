@@ -1,0 +1,3 @@
+Q1: The package job has needs: test sp ot waits for both test jobs to finish. if either test fails, the package job is skipped
+Q2: Continuous Delivery means code is ready to be released but a person needs to approve the release. Continuous deployment automatically releases code without needing approval
+Q3: Jenkins usually runs on a server that the company manages, while github actions is built into github. A company might choose jenkins for more control
